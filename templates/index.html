@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Code Reviewer</title>
+</head>
+<body>
+    <h2>AI Code Reviewer</h2>
+    <form method="POST">
+        <textarea name="code" rows="10" cols="60" placeholder="Paste Python code here...">{{ code }}</textarea><br><br>
+        <button type="submit">Check Code</button>
+    </form>
+
+    <h3>Feedback:</h3>
+    <ul>
+        {% for line in feedback %}
+            <li>{{ line }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
